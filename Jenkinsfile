@@ -7,6 +7,7 @@ pipeline {
         K8S_NAMESPACE = 'web-cicd2'
         K8S_DEPLOYMENT = 'webapp'
         K8S_CONTAINER = 'nginx'
+        KUBECONFIG = '/var/lib/jenkins/.kube/config'
     }
 
     stages {
