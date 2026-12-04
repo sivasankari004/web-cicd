@@ -1,21 +1,22 @@
-cat > deployment.yaml << 'EOF'
+
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: web-cicd
+  name: webapp
+  namespace: web-cicd2
 spec:
   replicas: 2
   selector:
     matchLabels:
-      app: web-cicd
+      app: webapp
   template:
     metadata:
       labels:
-        app: web-cicd
+        app: webapp
     spec:
       containers:
-            - name: web-cicd
-        image: sivasankari004/web-cicd:latest
-        ports:
-                - containerPort: 80
-EOF
+        - name: nginx
+          image: sivasankari0041/web-cicd:latest
+          ports:
+            - containerPort: 80
+          imagePullPolicy: Always

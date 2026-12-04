@@ -1,14 +1,14 @@
-cat > service.yaml << 'EOF'
+
 apiVersion: v1
 kind: Service
 metadata:
-  name: web-cicd-service
+  name: webapp-service
+  namespace: web-cicd2
 spec:
   type: NodePort
   selector:
-    app: web-cicd
+    app: webapp
   ports:
     - port: 80
-    targetPort: 80
-    nodePort: 30080
-EOF
+      targetPort: 80
+      nodePort: 30080
