@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover premium homes, apartments and luxury properties with Estately.">
+    <title>ESTATELY | Find Your Dream Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+        <a href="#home" class="logo">ESTATELY<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#properties">Properties</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="nav-btn">Get in Touch ↗</a>
+    </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+        <span class="eyebrow">YOUR FUTURE STARTS HERE</span>
+        <h1>Find a Place<br>You'll <em>Love</em> to Call Home.</h1>
+        <p>Discover exceptional properties, beautiful spaces and extraordinary places to live.</p>
+        <div class="hero-buttons">
+            <a href="#properties" class="btn btn-primary">Explore Properties ↗</a>
+            <a href="#about" class="btn btn-outline">Discover More</a>
+        </div>
+    </div>
+
+    <div class="hero-bottom container">
+        <span>01 — EXCEPTIONAL LIVING</span>
+        <span>PREMIUM PROPERTIES · TRUSTED SERVICE</span>
+    </div>
+</section>
+
+<section class="search-section container">
+    <div class="search-heading">
+        <div>
+            <span class="section-tag">FIND YOUR PLACE</span>
+            <h2>Search Your Dream Property</h2>
+        </div>
+    </div>
+
+    <div class="search-box">
+        <div class="search-field">
+            <label for="location">Location</label>
+            <input type="text" id="location" placeholder="Enter city or area">
+        </div>
+        <div class="search-field">
+            <label for="propertyType">Property Type</label>
+            <select id="propertyType">
+                <option value="all">All Properties</option>
+                <option value="house">House</option>
+                <option value="apartment">Apartment</option>
+                <option value="villa">Villa</option>
+            </select>
+        </div>
+        <div class="search-field">
+            <label for="budget">Maximum Budget</label>
+            <select id="budget">
+                <option value="all">Any Budget</option>
+                <option value="5000000">₹50 Lakhs</option>
+                <option value="10000000">₹1 Crore</option>
+                <option value="20000000">₹2 Crore</option>
+                <option value="50000000">₹5 Crore</option>
+            </select>
+        </div>
+        <button class="btn btn-primary search-btn" id="searchBtn">Search ↗</button>
+    </div>
+    <p id="searchMessage" class="search-message" aria-live="polite"></p>
+</section>
+
+<section class="properties section-padding" id="properties">
+    <div class="container">
+        <div class="section-header">
+            <div>
+                <span class="section-tag">HANDPICKED FOR YOU</span>
+                <h2>Explore Our Properties</h2>
+                <p>Find a property that perfectly matches your lifestyle.</p>
+            </div>
+            <a href="#properties" class="text-link">Discover All Properties ↗</a>
+        </div>
+
+        <div class="property-grid" id="propertyGrid">
+
+            <article class="property-card" data-type="villa" data-price="18500000" data-location="chennai">
+                <div class="property-image">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=900" alt="Modern luxury villa">
+                    <span class="property-badge">FEATURED</span>
+                    <button class="favorite" aria-label="Save property" aria-pressed="false">♡</button>
+                </div>
+                <div class="property-info">
+                    <span class="property-location">⌖ ECR, Chennai</span>
+                    <h3>Modern Luxury Villa</h3>
+                    <div class="property-details">
+                        <span>🛏 4 Beds</span><span>🚿 3 Baths</span><span>▧ 2,800 sqft</span>
+                    </div>
+                    <div class="property-footer">
+                        <div><small>Starting from</small><strong>₹1.85 Cr</strong></div>
+                        <a href="#contact" class="view-btn">View ↗</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="property-card" data-type="apartment" data-price="8500000" data-location="bangalore">
+                <div class="property-image">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900" alt="Contemporary apartment">
+                    <span class="property-badge">POPULAR</span>
+                    <button class="favorite" aria-label="Save property" aria-pressed="false">♡</button>
+                </div>
+                <div class="property-info">
+                    <span class="property-location">⌖ Whitefield, Bangalore</span>
+                    <h3>Contemporary Apartment</h3>
+                    <div class="property-details">
+                        <span>🛏 3 Beds</span><span>🚿 2 Baths</span><span>▧ 1,650 sqft</span>
+                    </div>
+                    <div class="property-footer">
+                        <div><small>Starting from</small><strong>₹85 Lakhs</strong></div>
+                        <a href="#contact" class="view-btn">View ↗</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="property-card" data-type="house" data-price="12500000" data-location="coimbatore">
+                <div class="property-image">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900" alt="Elegant family home">
+                    <span class="property-badge">NEW LISTING</span>
+                    <button class="favorite" aria-label="Save property" aria-pressed="false">♡</button>
+                </div>
+                <div class="property-info">
+                    <span class="property-location">⌖ RS Puram, Coimbatore</span>
+                    <h3>Elegant Family Home</h3>
+                    <div class="property-details">
+                        <span>🛏 3 Beds</span><span>🚿 3 Baths</span><span>▧ 2,100 sqft</span>
+                    </div>
+                    <div class="property-footer">
+                        <div><small>Starting from</small><strong>₹1.25 Cr</strong></div>
+                        <a href="#contact" class="view-btn">View ↗</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="property-card" data-type="villa" data-price="32000000" data-location="hyderabad">
+                <div class="property-image">
+                    <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=900" alt="Premium villa">
+                    <span class="property-badge">LUXURY</span>
+                    <button class="favorite" aria-label="Save property" aria-pressed="false">♡</button>
+                </div>
+                <div class="property-info">
+                    <span class="property-location">⌖ Jubilee Hills, Hyderabad</span>
+                    <h3>Signature Premium Villa</h3>
+                    <div class="property-details">
+                        <span>🛏 5 Beds</span><span>🚿 4 Baths</span><span>▧ 3,600 sqft</span>
+                    </div>
+                    <div class="property-footer">
+                        <div><small>Starting from</small><strong>₹3.2 Cr</strong></div>
+                        <a href="#contact" class="view-btn">View ↗</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="property-card" data-type="apartment" data-price="6200000" data-location="chennai">
+                <div class="property-image">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900" alt="Stylish apartment interior">
+                    <span class="property-badge">BEST VALUE</span>
+                    <button class="favorite" aria-label="Save property" aria-pressed="false">♡</button>
+                </div>
+                <div class="property-info">
+                    <span class="property-location">⌖ OMR, Chennai</span>
+                    <h3>Urban Living Apartment</h3>
+                    <div class="property-details">
+                        <span>🛏 2 Beds</span><span>🚿 2 Baths</span><span>▧ 1,200 sqft</span>
+                    </div>
+                    <div class="property-footer">
+                        <div><small>Starting from</small><strong>₹62 Lakhs</strong></div>
+                        <a href="#contact" class="view-btn">View ↗</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="property-card" data-type="house" data-price="14500000" data-location="puducherry">
+                <div class="property-image">
+                    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900" alt="Beautiful independent house">
+                    <span class="property-badge">EXCLUSIVE</span>
+                    <button class="favorite" aria-label="Save property" aria-pressed="false">♡</button>
+                </div>
+                <div class="property-info">
+                    <span class="property-location">⌖ White Town, Puducherry</span>
+                    <h3>Coastal Heritage Home</h3>
+                    <div class="property-details">
+                        <span>🛏 3 Beds</span><span>🚿 3 Baths</span><span>▧ 2,400 sqft</span>
+                    </div>
+                    <div class="property-footer">
+                        <div><small>Starting from</small><strong>₹1.45 Cr</strong></div>
+                        <a href="#contact" class="view-btn">View ↗</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+        <p class="no-results" id="noResults" hidden>No properties match your search. Try different filters.</p>
+    </div>
+</section>
+
+<section class="about-section section-padding" id="about">
+    <div class="container about-grid">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1000" alt="Beautiful modern home interior">
+            <div class="experience-card">
+                <strong>10+</strong>
+                <span>Years of Excellence</span>
+            </div>
+        </div>
+        <div class="about-content">
+            <span class="section-tag">ABOUT ESTATELY</span>
+            <h2>We Don't Just Find Houses. We Find <em>Homes.</em></h2>
+            <p>At Estately, we believe every property has a story and every family deserves a place to create their own. Our team makes finding your perfect property simple, transparent and enjoyable.</p>
+            <div class="about-points">
+                <div><span>01</span><p><strong>Personalised Service</strong><br>Solutions tailored to your needs.</p></div>
+                <div><span>02</span><p><strong>Trusted Expertise</strong><br>Professional property guidance.</p></div>
+                <div><span>03</span><p><strong>Quality Properties</strong><br>Carefully selected listings.</p></div>
+            </div>
+            <a href="#contact" class="btn btn-dark">Know More About Us ↗</a>
+        </div>
+    </div>
+</section>
+
+<section class="stats-section">
+    <div class="container stats-grid">
+        <div><strong>500+</strong><span>Properties Listed</span></div>
+        <div><strong>350+</strong><span>Happy Clients</span></div>
+        <div><strong>10+</strong><span>Years Experience</span></div>
+        <div><strong>25+</strong><span>Expert Agents</span></div>
+    </div>
+</section>
+
+<section class="services-section section-padding" id="services">
+    <div class="container">
+        <div class="section-header centered">
+            <div>
+                <span class="section-tag">WHAT WE OFFER</span>
+                <h2>Our Professional Services</h2>
+                <p>Everything you need for a confident property journey.</p>
+            </div>
+        </div>
+        <div class="services-grid">
+            <div class="service-card"><div class="service-icon">⌂</div><h3>Buy a Property</h3><p>Explore carefully selected homes that suit your budget and lifestyle.</p><a href="#properties">Explore Properties ↗</a></div>
+            <div class="service-card"><div class="service-icon">⌑</div><h3>Sell Your Property</h3><p>Connect with potential buyers and get professional selling support.</p><a href="#contact">Get Started ↗</a></div>
+            <div class="service-card"><div class="service-icon">◇</div><h3>Property Consultation</h3><p>Get expert guidance to make informed real estate decisions.</p><a href="#contact">Book Consultation ↗</a></div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container cta-content">
+        <span class="section-tag">YOUR DREAM HOME AWAITS</span>
+        <h2>Ready to Find Your<br>Perfect Place?</h2>
+        <p>Let's make your next move a memorable one.</p>
+        <a href="#contact" class="btn btn-primary">Let's Talk Today ↗</a>
+    </div>
+</section>
+
+<section class="contact-section section-padding" id="contact">
+    <div class="container contact-grid">
+        <div class="contact-info">
+            <span class="section-tag">GET IN TOUCH</span>
+            <h2>Let's Start a<br><em>Conversation.</em></h2>
+            <p>Have questions about a property? Our team is here to help you find the right place.</p>
+            <div class="contact-detail"><span>✉</span><div><small>Email Us</small><strong>hello@estately.com</strong></div></div>
+            <div class="contact-detail"><span>☎</span><div><small>Call Us</small><strong>+91 98765 43210</strong></div></div>
+            <div class="contact-detail"><span>⌖</span><div><small>Visit Us</small><strong>Chennai, Tamil Nadu, India</strong></div></div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+            <h3>Send Us a Message</h3>
+            <div class="form-row">
+                <div class="form-group"><label for="name">Your Name</label><input id="name" name="name" type="text" placeholder="Enter your name" required></div>
+                <div class="form-group"><label for="email">Email Address</label><input id="email" name="email" type="email" placeholder="Enter your email" required></div>
+            </div>
+            <div class="form-group"><label for="phone">Phone Number</label><input id="phone" name="phone" type="tel" placeholder="Enter your phone number" required></div>
+            <div class="form-group"><label for="interest">Interested In</label>
+                <select id="interest" name="interest">
+                    <option>Buying a Property</option>
+                    <option>Selling a Property</option>
+                    <option>Property Consultation</option>
+                    <option>Other</option>
+                </select>
+            </div>
+            <div class="form-group"><label for="message">Your Message</label><textarea id="message" name="message" rows="4" placeholder="Tell us what you're looking for..." required></textarea></div>
+            <button type="submit" class="btn btn-dark submit-btn">Send Message ↗</button>
+            <p id="formMessage" aria-live="polite"></p>
+        </form>
+    </div>
+</section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-main">
+        <div class="footer-brand">
+            <a href="#home" class="logo">ESTATELY<span>.</span></a>
+            <p>Discover exceptional properties and create a place where life feels extraordinary.</p>
+        </div>
+        <div><h4>Explore</h4><a href="#home">Home</a><a href="#properties">Properties</a><a href="#about">About Us</a></div>
+        <div><h4>Services</h4><a href="#services">Buy Property</a><a href="#services">Sell Property</a><a href="#services">Consultation</a></div>
+        <div><h4>Connect</h4><a href="#contact">Contact Us</a><a href="mailto:hello@estately.com">Email</a><a href="#contact">Get Support</a></div>
+    </div>
+    <div class="container footer-bottom">
+        <span>© 2026 ESTATELY. All rights reserved.</span>
+        <span>Designed for Better Living.</span>
+    </div>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
